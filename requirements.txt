@@ -1,0 +1,25 @@
+# Core RAG stack
+faiss-cpu==1.8.0
+sentence-transformers==3.0.1
+google-generativeai==0.7.2
+
+# Config & validation
+pydantic==2.7.4
+pydantic-settings==2.3.4
+
+# Resilience
+tenacity==8.3.0
+
+# Logging
+structlog==24.2.0
+
+# Data
+pandas==2.2.2
+numpy==1.26.4
+
+# Dev / test
+pytest==8.2.2
+pytest-mock==3.14.0
+
+# Env
+python-dotenv==1.0.1

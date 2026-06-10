@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+.env
+
+# Logs
+logs/
+*.log
+
+# Vector Store
+vectorstore/
+
+# VS Code
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db
